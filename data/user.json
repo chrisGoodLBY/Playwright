@@ -1,0 +1,14 @@
+{
+  "adminUser": {
+    "user": "tomsmith",
+    "pass": "SuperSecretPassword!"
+  },
+  "invalidUser": {
+    "user": "baduser",
+    "pass": "wrongpassword"
+  },
+  "standardUser": {
+    "user": "flash",
+    "pass": "anotherPassword123"
+  }
+}
